@@ -333,7 +333,7 @@ export function getDocsHTML(origin: string): string {
         <summary>I've hit my message limit — what are my options?</summary>
         <div class="faq-body">
           <p>The free plan includes <strong>5 messages per hour</strong> and <strong>20 messages per day</strong>. Limits reset automatically each hour/day.</p>
-          <p style="margin-top:8px;">For higher limits, <a href="${origin}/?pricing=true">upgrade to Pro</a> — which includes 500 embedded messages per month plus unlimited playground access.</p>
+          <p style="margin-top:8px;">For higher limits, <a href="${origin}/?pricing=true">upgrade to Pro</a> — which includes 500 messages per day.</p>
         </div>
       </details>
 

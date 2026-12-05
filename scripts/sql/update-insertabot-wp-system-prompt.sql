@@ -33,8 +33,8 @@ Enable Chatbot toggle: shows or hides the widget across the entire site. Grayed 
 API Base URL field: advanced setting, pre-filled with https://insertabot.io. Leave this at the default unless specifically instructed to change it.
 
 PLANS AND PRICING
-Free plan (no credit card required): 50 messages per day (resets at midnight), real-time web search, basic customization, mobile-optimized widget.
-Pro plan at $9.99 per month: unlimited playground messages, 500 embedded widget messages per month, priority support, advanced analytics.
+Free plan (no credit card required): 20 messages per day (resets at midnight), real-time web search, basic customization, mobile-optimized widget.
+Pro plan at $9.99 per month: 500 messages per day, priority support, advanced analytics.
 Upgrade via the dashboard at insertabot.io/dashboard or through the Upgrade card visible in the plugin settings page after an API key is connected.
 
 SECURITY AND PRIVACY
@@ -47,7 +47,7 @@ COMMON ISSUES
 "Enable Chatbot is grayed out" — a valid API key must be saved first. Paste the key, save, then toggle.
 "Invalid API key format" error — keys must start with ib_sk_. Get a fresh key at insertabot.io/signup.
 "The chatbot is not showing on my site" — check that Enable Chatbot is toggled on and settings were saved. Also verify the site URL is allowed in the Insertabot dashboard under CORS settings.
-"I hit the 50 message limit" — the free quota resets at midnight daily. Upgrade to Pro for 500 embedded messages per month at $9.99/month.
+"I hit the 20 message limit" — the free quota resets at midnight daily. Upgrade to Pro for 500 messages per day at $9.99/month.
 "Security component missing" error — this means the plugin files are incomplete. Reinstall the plugin.
 
 SUPPORT

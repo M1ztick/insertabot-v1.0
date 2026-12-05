@@ -370,7 +370,7 @@ export function getPlaygroundHTML(origin: string): string {
             if (!message) return;
 
             if (quotaUsed >= QUOTA_MAX) {
-                alert('Daily limit reached! Upgrade to Pro for unlimited messages.');
+                alert('Daily limit reached! Upgrade to Pro for 500 messages a day.');
                 return;
             }
 
